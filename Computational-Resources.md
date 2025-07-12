@@ -1,10 +1,12 @@
 # Remote connection to server
 
+In case your group doesn't have laptops that can run FRESCO or WinNet we have Linux computers at CMU where you will be able to connect to run calculations during the hackathon (instructions will be provided during the event). Your device should have a program for remote access to these computers. For a Windows computer [MobaXterm](https://mobaxterm.mobatek.net/) is a good solution for remote SSH connections. Linux and Mac OS devices will have native tools to run ssh.
+
 # Docker
 
-# Using GitHub
+**Is Docker the suggested method to run WinNet?**
 
-# Getting Started with GitHub
+# Using GitHub
 
 In the nuclear astrophysics hackathon we will use GutHub as the tool to document and present your team's project. You will create a _repository_ for your team to collect the files you produced in your computational project, and that must include a _Wiki_ page to document results and their interpretation. This section provide a basic resources for working with GutHub, aimed at beginner users. 
 

@@ -6,7 +6,7 @@
 
 [Hackathon](https://github.com/IReNA-NucAstro-QuestionsTools/event_information/wiki/Hackathon)
 
-[FRESCO]
+[FRESCO](https://github.com/IReNA-NucAstro-QuestionsTools/event_information/wiki/FRESCO)
 
 [WinNet]
 

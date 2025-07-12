@@ -1,1 +1,3 @@
-stuff
+# Schedule
+
+# Code of Conduct

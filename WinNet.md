@@ -17,6 +17,8 @@ The [First Steps](https://nuc-astro.github.io/WinNet/index.html) in WinNet's web
 
 _How it Works_ and _Input Files_ are two other pages with important information to understand the basic functions and tools of the reaction network code.
 
+In case you want to learn more about reaction network calculations, you can check these [notes](https://psaltisa.github.io/teaching/reaction-networks)!
+
 # Detailed documentation
 
 Detailed technical information is available in the various pages of the [WinNet Documentation Website](https://nuc-astro.github.io/WinNet/index.html).

@@ -1,6 +1,6 @@
 # Installation instructions
 
-The source code for WinNet can be downloaded from GitHub:
+The source code for WinNet can be downloaded from [GitHub](https://github.com/nuc-astro/WinNet):
 
 After downloading the code, the procedure to install it will depend on the type operating system of your machine. See the _Prerequisits_ section of the **First Steps** page in [WinNet Documentation Website](https://nuc-astro.github.io/WinNet/index.html).
 

@@ -21,3 +21,6 @@ Detailed technical information is available in the various pages of the [WinNet 
 
 The article _The Nuclear Reaction Network WinNet_ by [Reichert et al. 2023](https://ui.adsabs.harvard.edu/abs/2023arXiv230507048R/abstract) provide a good description of the basic principles behind nuclear reaction networks and how they are implemente in WinNet.  As described in the README file of WinNet's GitHub, this is the article to cite when publishing any results obtained with WinNet.
 
+# Extended capabilities
+
+In case your project requires to change many reaction rates by a constant factor (*e.g.* an MC sensitivity study), a small modification (patch) on the source code is required. Ask [Thanassis](mailto:psaltis.tha@duke.edu) about it!

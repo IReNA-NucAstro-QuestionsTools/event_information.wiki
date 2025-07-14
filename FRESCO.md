@@ -15,4 +15,8 @@ A very good detailed guide to familiarize yourself with the code is the  _Gettin
 
 Detailed information on FRESCO is available in [www.fresco.org.uk](https://www.fresco.org.uk). Besides the technical information on the computer code there is good documentation regarding the theoretical models behind FRESCO. See its [documentation page](https://www.fresco.org.uk/documentation.htm).
 
+#  Additional Help 
+
+If you have further questions ask [Jonas Ferreira](mailto:jonasleonardo@id.uff.br) about it.
+
 

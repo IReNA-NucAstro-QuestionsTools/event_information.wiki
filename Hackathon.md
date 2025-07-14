@@ -21,7 +21,7 @@ You will form your own team. Three members is the suggested number for each. We 
 
 The IReNA-Hackathon workspace in Slack provides a space to connect with other participants and form your Hackathon team. You should have received an invitation link from the organizers. You can also contact them if you need help finding other participants who could match your science interests and level of expertise with the computational tools.
 
-To register your team email Alfredo Estrade **by 6 pm on Sunday 7/20**.
+To register your team email Alfredo Estrade or Javier Mas **by 6 pm on Sunday 7/20**.
 
 ## List of Participants
 

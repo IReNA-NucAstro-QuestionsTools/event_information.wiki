@@ -17,14 +17,15 @@ The [Computational Resources](https://github.com/IReNA-NucAstro-QuestionsTools/e
 
 # Teams
 
-You will create your own. Three participants is the suggested number for each team. We encourage teams around common science interests. Teams must have participants from **at least two different countries or networks**. This is important to fulfill IReNA's goal of connecting scientists across international borders and networks. 
+You will form your own team. Three members is the suggested number for each. We encourage teams around common science interests (see List of Participants below). Teams must have participants from **at least two different countries or networks**. This is important to fulfill IReNA's goal of connecting scientists across international borders and networks. 
 
 The IReNA-Hackathon workspace in Slack provides a space to connect with other participants and form your Hackathon team. You should have received an invitation link from the organizers. You can also contact them if you need help finding other participants who could match your science interests and level of expertise with the computational tools.
 
-To register your team, and its name, email Alfredo Estrade by 4 pm on Sunday 7/20.
+To register your team email Alfredo Estrade *by 6 pm on Sunday 7/20*.
 
+## List of Participants
 
-|	name	|	institution	|	code	|	research experience	|
+|	name	|	institution	|	code preference	|	research experience	|
 |	 ---	|	 ---	|	 ---	|	 ---	|
 |	Araceli García Flores	|	UNAM, Mexico	|	either one	|	experimental and theoretical work on nuclear reactions	|
 |	Baikang Guo	|	Central Michigan University, USA	|	WinNet	|	magnetism in massive stars	|

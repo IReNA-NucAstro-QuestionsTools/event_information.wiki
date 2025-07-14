@@ -23,3 +23,28 @@ The IReNA-Hackathon workspace in Slack provides a space to connect with other pa
 
 To register your team, and its name, email Alfredo Estrade by 4 pm on Sunday 7/20.
 
+
+|	name	|	institution	|	code	|	research experience	|
+|	 ---	|	 ---	|	 ---	|	 ---	|
+|	Araceli García Flores	|	UNAM, Mexico	|	either one	|	experimental and theoretical work on nuclear reactions	|
+|	Baikang Guo	|	Central Michigan University, USA	|	WinNet	|	magnetism in massive stars	|
+|	Balázs Szányi	|	Konkoly Observatory, Hungary	|	WinNet	|	experiments for beta decays and neutron cature reactions; databases for reaction network codes	|
+|	Brendon M. Kaniecki	|	Central Michigan University, USA	|	WinNet	|	models for r-process nucleosynthesis	|
+|	Chloe Jones	|	University of Notre Dame, USA	|	WinNet	|	experiments for indirect measurements of neutron capture reactions	|
+|	Gabriel Pistore Cessel	|	University of Sao Paulo, Brasil	|	FRESCO	|	fusion reactions	|
+|	Jessica Kerollayne Lemos Chaves	|	University of Sao Paulo, Brasil	|	FRESCO	|	nuclear reaction experiments in weakly bound nuclei	|
+|	João Afonso Peres Jantarada	|	LIP, Portugal	|	WinNet	|	astrophysics modeling of the p-process	|
+|	Jorge Luis Gomez Ramirez	|	TANDAR, Argentina	|	FRESCO	|	break-up nuclear reactions	|
+|	Khang Pham	|	Texas A&M University, USA	|	FRESCO	|	thermonuclear reactions for Novae nucleosynthesis	|
+|	Molly McLain	|	Louisiana State University, USA	|	FRESCO	|	properties of mirrow nuclei and their relevance to indirect nuclear reaction techniques	|
+|	Oscar Eduardo Lopez	|	UNAM, Mexico	|	FRESCO	|	development of gamma-ray detectors	|
+|	Phong Dang	|	Louisiana State University, USA	|	WinNet	|	symmetry-based methods on nuclear structure models	|
+|	Rajesh Ghimire	|	Livermore National Lab, USA	|	WinNet	|	transfer reactions as indirect measurement of reactions on unsetable isotopes for astrophysics	|
+|	Ryan Amberger	|	Texas A&M University, USA	|	either one	|	experimental nuclear astrophysics	|
+|	Salomón Gómez Rivera	|	UNAM, Mexico	|	FRESCO	|	nuclear reaction models	|
+|	Sean Patrick Byrne	|	University of Mass. Lowell, USA	|	WinNet	|	nuclear uncertainties in x-ray burst and p-process nucleosynthesis models	|
+|	Sebastián Gómez García	|	IEM, CSIC, Spain	|	either one	|	transfer reactions measurements to study structure of unstable isotopes	|
+|	Sydney Coil	|	FRIB, USA	|	either one	|	beta-decay measurements to constrain strenght functions and neutron-capture rates	|
+|	Tomás Campante Tavares	|	LIP, Portugal	|	WinNet	|	atomic physics calculation relevant to kilonva models	|
+|	William Akira Yoshida Hatano	|	University of Sao Paulo, Brasil	|	FRESCO	|	assymetric nuclear reactions near Coulomb barrier energies	|
+|	Nesha Deva Pathirana	|	FRIB, USA	|	WinNet	|	experimental constraints to weak interaction rates for astrophysics	|

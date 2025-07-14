@@ -1,6 +1,6 @@
 # Hackathon Contest
 
-The hackathon is a competitive event. One were we strive to strike such balance between collaboration and competition that can propel science forwards in a rewarding endeavor for all involved. A competition nonetheless (with modest prizes). 
+The hackathon is a competitive event. One were we strive to strike such balance between collaboration and competition that would propel science forwards in a rewarding endeavor for all involved. A competition nonetheless (with modest prizes). 
 
 You will work on a team project, which will be evaluated based on the following criteria:
 

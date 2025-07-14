@@ -4,7 +4,7 @@ In case your group doesn't have laptops that can run FRESCO or WinNet we have Li
 
 # Docker
 
-**Is Docker the suggested method to run WinNet?**
+If your teams does not have access to a Linux computer, running WinNet within a [Docker](https://en.wikipedia.org/wiki/Docker_(software)) container can be a good alternative. Instructions on how to install and run WinNet with Docker are available in the [GitHub Packages](https://nuc-astro.github.io/WinNet/DockerUsage.html) page of its website.
 
 # Using GitHub
 

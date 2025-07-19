@@ -1,6 +1,10 @@
 # Schedule
 
-Preliminary schedule
+## Departure to Beaver Island
+
+If you are traveling in shared rides with the rest of the group, we will meet at 8:00 am in the lobby of the Kellogg Center Hotel to depart to Charlevoix.
+
+## Preliminary Timetable
 
 ![Preliminary schedule](https://github.com/IReNA-NucAstro-QuestionsTools/event_information/blob/main/images/schedule_v2.png)
 

@@ -27,11 +27,13 @@ To register your team email [Alfredo Estrade](mailto:estra1a@cmich.edu) or [Javi
 
 |	Team	|	Team Name	|
 |	 ---	|	 ---	|
-|	Gabriel, Oscar, William	|	TBA |
-|	Brendon, Sean, Ryan	|	also TBA |
-|       Jessica, Jorge, ... | TBD |
-|	Balazs, Chloe, Sydney |	also TBA |
-|	TBD	|	also TBA |
+|	Araceli, Jessica, Jorge	|	tbd	|
+|	Balazs, Chloe, Sydney	|	also tbd	|
+|	Khang, Molly, Sebastian	|	also tbd	|
+|	Baikang, Neshad, Rajesh	|	also tbd	|
+|	Brendon, Sean, Ryan	|	also tbd	|
+|	Gabriel, Oscar, William	|	also tbd	|
+|	Joao, Phong, Tomas	|	also tbd	|
 |	 ---	|	 ---	|
 
 ## List of Participants

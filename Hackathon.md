@@ -34,7 +34,6 @@ To register your team email [Alfredo Estrade](mailto:estra1a@cmich.edu) or [Javi
 |	Brendon, Sean, Ryan	|	also tbd	|
 |	Gabriel, Oscar, William	|	also tbd	|
 |	Joao, Phong, Tomas	|	also tbd	|
-|	 ---	|	 ---	|
 
 ## List of Participants
 

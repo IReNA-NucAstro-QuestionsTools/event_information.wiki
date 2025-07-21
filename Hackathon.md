@@ -23,6 +23,17 @@ The IReNA-Hackathon workspace in Slack provides a space to connect with other pa
 
 To register your team email [Alfredo Estrade](mailto:estra1a@cmich.edu) or [Javier Mas](mailto:javier.mas@correo.nucleares.unam.mx) **by 6 pm on Sunday 7/20**.
 
+## Teams
+
+|	Team	|	Team Name	|
+|	 ---	|	 ---	|
+|	Gabriel, Oscar, William	|	TBA |
+|	Brendon, Sean, Ryan	|	also TBA |
+|       Jessica, Jorge, ... | TBD |
+|	Balazs, Chloe, Sydney |	also TBA |
+|	TBD	|	also TBA |
+|	 ---	|	 ---	|
+
 ## List of Participants
 
 |	name	|	institution	|	code preference	|	research experience	|

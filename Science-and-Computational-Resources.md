@@ -1,3 +1,12 @@
+# Nuclear Astro Resources
+
+Resources suggested in Phil's lecture:
+
+cococubed; Frank Timmes'website: [cococubed.com](https://cococubed.com/)
+
+_Nuclear Physics of Stars_ by Christian Iliadis
+
+
 # Remote connection to server
 
 In case your group doesn't have laptops that can run FRESCO or WinNet we have Linux computers at CMU where you will be able to connect to run calculations during the hackathon (instructions will be provided during the event). Your device should have a program for remote access to these computers. For a Windows computer [MobaXterm](https://mobaxterm.mobatek.net/) is a good solution for remote SSH connections. Linux and Mac OS devices will have native tools to run ssh.

@@ -12,7 +12,18 @@ The project of your team will be evaluated based on the following criteria:
 - Interest and relevance to science questions in nuclear astrophysics
 
 
-**Deliverables:** Each team will be judged based solely on the content of their _GitHub Repository_. The main source of information to evaluate your project will be the documentation in the _Wiki Page_ of the repository. It should include a brief explanation of the nuclear astrophysics question addressed by your team, highlight all the relevant results of your calculations (as plots, movies, etc) and describe the main conclusions of the project. The repository should also include the files necessary to run your calculations and their output, as well as any relevant files for the analysis of the output from your code. 
+**Deliverables:** Each team will be judged based solely on the content of their _GitHub Repository_. The main source of information to evaluate your project will be the documentation in the _Wiki Page_ of the repository. 
+
+These are examples of information that will be included in the Wiki page of your project:
+
+- The scientific question addressed by your project (_useful for project presentation_).
+- A plan for the specific calculations you will perform with FRESCO or WinNet (_useful for project presentation_).
+- Description of procedures or lessons learned when running the calculations.
+- Documentation and highlights for all the relevant scientific or technical results of the calculations (a good place to show off data visualization skills).
+- Description of the main conclusions of the project.
+
+The repository is also a good place to collect the input files required to run your calculations or any relevant code you developed or used to analyze its results.
+
 
 The [Computational Resources](https://github.com/IReNA-NucAstro-QuestionsTools/event_information/wiki/Computational-Resources) page includes links with basic information on how to edit a wiki page. Note that you team's repository must be set to Public mode to be able to host a Wiki.
 

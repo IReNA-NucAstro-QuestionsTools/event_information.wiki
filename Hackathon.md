@@ -12,7 +12,7 @@ The project of your team will be evaluated based on the following criteria:
 - Interest and relevance to science questions in nuclear astrophysics
 
 
-**Deliverables:** Each team will be judged based solely on the content of their _GitHub Repository_. The main source of information to evaluate your project will be the documentation in the _Wiki Page_ of the repository. 
+**Deliverables:** Each team will be judged based solely on the content of their _GitHub Repository_. The main source of information to evaluate your project will be the documentation in the _Wiki Page_. 
 
 These are examples of information that will be included in the Wiki page of your project:
 

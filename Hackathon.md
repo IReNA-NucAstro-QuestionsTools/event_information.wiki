@@ -14,7 +14,7 @@ The project of your team will be evaluated based on the following criteria:
 
 **Deliverables:** Each team will be judged based solely on the content of their _GitHub Repository_. The main source of information to evaluate your project will be the documentation in the _Wiki Page_. 
 
-These are examples of information that will be included in the Wiki page of your project:
+These are examples of information that can be included in the Wiki page of your project:
 
 - The scientific question addressed by your project (_useful for project presentation_).
 - A plan for the specific calculations you will perform with FRESCO or WinNet (_useful for project presentation_).

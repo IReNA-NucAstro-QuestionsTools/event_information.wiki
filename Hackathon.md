@@ -2,14 +2,15 @@
 
 The hackathon is a competitive event. One were we strive to strike such balance between collaboration and competition that would propel science forwards in a rewarding endeavor for all involved. A competition nonetheless (with modest prizes). 
 
-You will work on a team project, which will be evaluated based on the following criteria:
+**The Challenge:** Apply FRESCO or WinNet to a question relevant to nuclear astrophysics
+
+The project of your team will be evaluated based on the following criteria:
 
 - Originality and creativity of the work
 - Technical difficulty of the computational approach
-- Quality of the data visualization and presentation of the results
+- Quality of the presentation of the results
 - Interest and relevance to science questions in nuclear astrophysics
 
-The specific challenge of the hackathon will be announced during the first day of the event.
 
 **Deliverables:** Each team will be judged based solely on the content of their _GitHub Repository_. The main source of information to evaluate your project will be the documentation in the _Wiki Page_ of the repository. It should include a brief explanation of the nuclear astrophysics question addressed by your team, highlight all the relevant results of your calculations (as plots, movies, etc) and describe the main conclusions of the project. The repository should also include the files necessary to run your calculations and their output, as well as any relevant files for the analysis of the output from your code. 
 

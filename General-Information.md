@@ -6,7 +6,6 @@ If you are traveling in shared rides with the rest of the group, we will meet at
 
 ## Timetable
 
-![Schedule](https://github.com/IReNA-NucAstro-QuestionsTools/event_information/blob/main/images/schedule_v3.png)
 
 # Code of Conduct
 

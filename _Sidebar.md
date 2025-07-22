@@ -10,4 +10,4 @@
 
 [WinNet](https://github.com/IReNA-NucAstro-QuestionsTools/event_information/wiki/WinNet)
 
-[Computational Resources](https://github.com/IReNA-NucAstro-QuestionsTools/event_information/wiki/Computational-Resources)
+[Science and Computational Resources](https://github.com/IReNA-NucAstro-QuestionsTools/event_information/wiki/Computational-Resources)

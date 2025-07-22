@@ -5,7 +5,8 @@ Resources suggested in Phil's lecture:
 cococubed; Frank Timmes'website: [cococubed.com](https://cococubed.com/)
 
 _Nuclear Physics of Stars_ by Christian Iliadis
-You might be able to access a online textbook from the CMU library with the guest login information: [online textbook](https://ebookcentral.proquest.com/lib/cmich-ebooks/detail.action?pq-origsite=primo&docID=482077)
+
+You might be able to access a online copy of the textbook from the CMU library with the guest login information: [online textbook](https://ebookcentral.proquest.com/lib/cmich-ebooks/detail.action?pq-origsite=primo&docID=482077)
 
 # Remote connection to server
 

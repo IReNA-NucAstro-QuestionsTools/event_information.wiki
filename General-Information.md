@@ -7,6 +7,8 @@ If you are traveling in shared rides with the rest of the group, we will meet at
 ## Timetable
 
 
+![Schedule](https://github.com/IReNA-NucAstro-QuestionsTools/event_information/blob/main/images/schedule_v3.png)
+
 # Code of Conduct
 
 IReNA workshops and conferences are community events intended for networking and collaboration as well as learning. We value the participation of every attendee and want all attendees to have an enjoyable and productive experience. Accordingly, all attendees are expected to abide by the following Code of Conduct. Any participant who wishes to report a violation of this policy is encouraged to speak to Alfredo Estrade or Luis Acosta, as they have agreed to serve as a point of contact (or if desired, to another member of the organizing team). Thank you for helping make this a welcoming, friendly event for all.

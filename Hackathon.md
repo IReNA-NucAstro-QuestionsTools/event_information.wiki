@@ -39,13 +39,13 @@ To register your team email [Alfredo Estrade](mailto:estra1a@cmich.edu) or [Javi
 
 |	Team	|	Team Name	|
 |	 ---	|	 ---	|
-|	Araceli, Jessica, Jorge	|	tbd	|
-|	Balazs, Chloe, Sydney	|	also tbd	|
-|	Khang, Molly, Sebastian	|	also tbd	|
-|	Baikang, Neshad, Rajesh	|	also tbd	|
-|	Brendon, Sean, Ryan	|	also tbd	|
-|	Gabriel, Oscar, William	|	also tbd	|
-|	Joao, Phong, Tomas	|	also tbd	|
+|	Araceli, Jessica, Jorge	|	--	|
+|	Balazs, Chloe, Sydney	|	PHAILURE	|
+|	Khang, Molly, Sebastian	|	LiPS	|
+|	Baikang, Neshad, Rajesh	|	Group TBD	|
+|	Brendon, Sean, Ryan	|	Supernova Sunburn	|
+|	Gabriel, Oscar, William	|	The Beaver Budies	|
+|	Joao, Phong, Tomas	|	KiSuNova	|
 
 ## List of Participants
 
